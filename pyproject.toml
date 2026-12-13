@@ -1,15 +1,15 @@
 [project]
 name = "pixshare"
-version = "0.2.10"
+version = "0.2.11"
 description = "A Django web application for users to bookmark and share images"
 requires-python = ">=3.12.0"
 dependencies = [
-    "Django (==6.1.3)",
-    "environs[django] (==15.2.0)",
+    "Django (==6.1.4)",
+    "environs[django] (==15.3.0)",
     "django-extensions (==4.1.0)",
-    "psycopg[binary] (==3.3.9)",
+    "psycopg[binary] (==3.3.10)",
     "Pillow (==13.0.0)",
-    "social-auth-app-django (==8.1.0)",
+    "social-auth-app-django (==8.3.0)",
     "requests (==2.34.2)",
     "easy-thumbnails (==2.10.1)",
     "redis (==4.6.0)",
@@ -36,6 +36,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Internet :: WWW/HTTP",
 ]
 
@@ -43,16 +44,16 @@ classifiers = [
 Homepage = "https://github.com/kevinbowen777/pixshare.git"
 Changelog = "https://github.com/kevinbowen777/pixshare/CHANGELOG.rst"
 Repository = "https://github.com/kevinbowen777/pixshare.git"
-Documentation = "file:///docs/_build/index.html"
+Documentation = "https://github.com/kevinbowen777/pixshare/docs/html/index.rst"
 
 [tool.poetry]
 package-mode = false
 
 [tool.poetry.dependencies]
-python = ">=3.12.0, <3.15.0"
+python = ">=3.12.0, <3.16.0"
 
 [tool.poetry.group.dev.dependencies]
-django-debug-toolbar = ">=8.0, <9.0"
+django-debug-toolbar = "9.0.0"
 pre-commit = ">=4.0, <5.0"
 ruff = ">=0.8, <1.0"
 nox = "2026.10.20"
@@ -64,11 +65,11 @@ coverage = { version = ">=7.0.0, <8.0.0", extras = ["toml"] }
 django-coverage-plugin = ">=3.2.0, <3.3.0"
 sphinx = "9.1.0"
 djlint = ">=1.50.0, <1.60.0"
-sphinx-lint = "1.0.2"
+sphinx-lint = "1.1.0"
 werkzeug = ">=3.1, <4.0"
-pyopenssl = ">=26.0, <27.0"
+pyopenssl = "26.5.1"
 furo = "2025.12.19"
-django-types = ">=0.24.0, <0.25.0"
+django-types = "0.25.0"
 pip-audit = "2.10.1"
 towncrier = "26.9.0"
 myst-parser = "5.2.0"
@@ -133,7 +134,7 @@ ignore = ["docs/source"]
 defineConstant = { DEBUG = true }
 stubPath = ""
 # The following may need to be modified when collaborating with others
-venv = "pixshare-6u_ddoxM-py3.14"
+venv = "pixshare-6u_ddoxM-py3.15"
 venvPath = "../../../venvs"
 # More portable venv config
 # venvPath = "."
@@ -155,11 +156,11 @@ reportUnnecessaryCast = "warning"
 reportUnnecessaryComparison = "error"
 reportUnnecessaryTypeIgnoreComment = "warning"
 
-pythonVersion = "3.14"
+pythonVersion = "3.15"
 pythonPlatform = "Linux"
 
 executionEnvironments = [
-  { root = ".", pythonVersion = "3.14", extraPaths = [ "account", "actions", "config" ] },
+  { root = ".", pythonVersion = "3.15", extraPaths = [ "account", "actions", "config" ] },
 ]
 
 [tool.pytest.ini_options]
@@ -184,8 +185,8 @@ unsafe-fixes = false
 line-length = 88
 indent-width = 4
 
-# Assume Python 3.14.x
-target-version = "py314"
+# Assume Python 3.15.x
+target-version = "py315"
 
 # Exclude a variety of commonly ignored directories.
 exclude = [
