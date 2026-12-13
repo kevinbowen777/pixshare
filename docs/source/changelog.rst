@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+pixshare 0.2.11 (2026-12-13)
+============================
+
+New features
+------------
+
+-  (`#362 <https://github.com/kevinbowen777/pixshare/362>`_): Upgrade Django to 6.1.4
+
+-  (`#362 <https://github.com/kevinbowen777/pixshare/362>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+-  (`#359 <https://github.com/kevinbowen777/pixshare/359>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#358 <https://github.com/kevinbowen777/pixshare/358>`_): Upgrade BitBucket remote repo URL
+
 pixshare 0.2.10 (2026-11-13)
 ============================
 
